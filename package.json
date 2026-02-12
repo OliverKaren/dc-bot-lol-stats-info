@@ -1,0 +1,19 @@
+{
+  "name": "discord-lol-bot",
+  "version": "1.0.0",
+  "description": "League of Legends Discord Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "axios": "^1.6.2",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.3.1",
+    "chartjs-node-canvas": "^4.1.6"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
